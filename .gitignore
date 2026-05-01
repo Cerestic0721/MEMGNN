@@ -1,0 +1,34 @@
+# Local data directory (junction/symlink to local Planetoid data; not committed)
+data/
+
+# Runtime experiment outputs
+results/
+runs/
+logs/
+checkpoints/
+pure_checkpoint/
+wandb/
+tensorboard/
+outputs/
+archive/
+
+# Model/data binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+*.log
+*.tmp
+
+# Local editor state
+.vscode/
